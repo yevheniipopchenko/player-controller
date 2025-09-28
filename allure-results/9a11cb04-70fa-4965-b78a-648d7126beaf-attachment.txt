@@ -1,0 +1,7 @@
+Method: DELETE
+URI: http://3.68.165.45/player/delete/testuser1759077620
+Headers:
+  Accept: application/json, application/javascript, text/javascript, text/json
+  Content-Type: application/json
+Body:
+"{\"playerId\":1326443267}"

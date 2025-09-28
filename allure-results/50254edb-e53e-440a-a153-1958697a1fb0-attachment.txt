@@ -1,0 +1,18 @@
+Status Code: 200
+Status Line: HTTP/1.1 200 
+Headers:
+  Content-Type: application/json
+  Transfer-Encoding: chunked
+  Date: Sun, 28 Sep 2025 17:04:33 GMT
+  Keep-Alive: timeout=60
+  Connection: keep-alive
+Body:
+{
+  "id" : 2880789,
+  "login" : "admin1759079073",
+  "password" : null,
+  "screenName" : null,
+  "gender" : null,
+  "age" : null,
+  "role" : null
+}

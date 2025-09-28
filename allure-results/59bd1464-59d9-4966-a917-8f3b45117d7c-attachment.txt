@@ -1,0 +1,7 @@
+Method: DELETE
+URI: http://3.68.165.45/player/delete/admin
+Headers:
+  Accept: application/json, application/javascript, text/javascript, text/json
+  Content-Type: application/json
+Body:
+"{\"playerId\":28947219}"

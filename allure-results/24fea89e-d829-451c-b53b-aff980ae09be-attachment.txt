@@ -1,0 +1,5 @@
+Method: GET
+URI: http://3.68.165.45/player/create/admin?age=25&gender=male&login=testuser1759077619&role=user&screenName=TestUser1759077619&password=password123
+Headers:
+  Accept: application/json, application/javascript, text/javascript, text/json
+  Content-Type: application/json

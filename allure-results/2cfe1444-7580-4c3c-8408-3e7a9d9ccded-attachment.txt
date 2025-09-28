@@ -1,0 +1,5 @@
+Method: GET
+URI: http://3.68.165.45/player/create/supervisor?age=25&gender=male&login=minPass1759078949897&role=user&screenName=MinPass1759078949897&password=pass123
+Headers:
+  Accept: application/json, application/javascript, text/javascript, text/json
+  Content-Type: application/json

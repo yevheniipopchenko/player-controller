@@ -1,0 +1,6 @@
+Status Code: 400
+Status Line: HTTP/1.1 400 
+Headers:
+  Content-Length: 0
+  Date: Sun, 28 Sep 2025 17:10:22 GMT
+  Connection: close

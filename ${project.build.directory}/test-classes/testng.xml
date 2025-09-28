@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="PlayerControllerTestSuite" thread-count="3" parallel="methods" verbose="2">
+    
+    <parameter name="app.base.url" value="http://3.68.165.45"/>
+    
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+    
+    <test name="PositiveTests" preserve-order="false">
+        <classes>
+            <class name="com.playercontroller.tests.PlayerControllerPositiveTests"/>
+        </classes>
+    </test>
+    
+    <test name="NegativeTests" preserve-order="false">
+        <classes>
+            <class name="com.playercontroller.tests.PlayerControllerNegativeTests"/>
+        </classes>
+    </test>
+    
+    <test name="RoleBasedTests" preserve-order="false">
+        <classes>
+            <class name="com.playercontroller.tests.PlayerControllerRoleBasedTests"/>
+        </classes>
+    </test>
+    
+    <test name="BugReproductionTests" preserve-order="false">
+        <classes>
+            <class name="com.playercontroller.tests.BugReproductionTests"/>
+        </classes>
+    </test>
+    
+</suite>

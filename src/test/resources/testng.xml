@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="PlayerControllerTestSuite" thread-count="3" parallel="methods" verbose="2">
+    
+    <parameter name="app.base.url" value="http://3.68.165.45"/>
+    
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+    
+    <test name="GetPlayerTests" preserve-order="false">
+        <classes>
+            <class name="com.playercontroller.tests.GetPlayerTests"/>
+        </classes>
+    </test>
+
+    <test name="CreatePlayerTests" preserve-order="false">
+        <classes>
+            <class name="com.playercontroller.tests.CreatePlayerTests"/>
+        </classes>
+    </test>
+    
+    <test name="GetAllPlayersTests" preserve-order="false">
+        <classes>
+            <class name="com.playercontroller.tests.GetAllPlayersTests"/>
+        </classes>
+    </test>
+    
+    <test name="UpdatePlayerTests" preserve-order="false">
+        <classes>
+            <class name="com.playercontroller.tests.UpdatePlayerTests"/>
+        </classes>
+    </test>
+    
+    <test name="DeletePlayerTests" preserve-order="false">
+        <classes>
+            <class name="com.playercontroller.tests.DeletePlayerTests"/>
+        </classes>
+    </test>
+    
+</suite>

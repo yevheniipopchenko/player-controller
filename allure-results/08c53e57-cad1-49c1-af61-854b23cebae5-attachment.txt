@@ -1,0 +1,7 @@
+Method: PATCH
+URI: http://3.68.165.45/player/update/supervisor/462800854
+Headers:
+  Accept: application/json, application/javascript, text/javascript, text/json
+  Content-Type: application/json
+Body:
+"{\"age\":35,\"gender\":\"female\",\"login\":null,\"password\":\"newpassword123\",\"role\":null,\"screenName\":null}"

@@ -1,0 +1,7 @@
+Method: POST
+URI: http://3.68.165.45/player/get
+Headers:
+  Accept: application/json, application/javascript, text/javascript, text/json
+  Content-Type: application/json
+Body:
+"{\"playerId\":-1}"
